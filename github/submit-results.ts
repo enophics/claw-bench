@@ -7,7 +7,7 @@ const tasksSummaryPath = process.env.TASKS_SUMMARY_PATH!;
 
 const summary = await readFile(tasksSummaryPath, "utf8");
 
-await fetch("https://claw.ai/bench/submission", {
+await fetch("https://claw.sc/bench/submission", {
   method: "POST",
   headers: {
     "Content-Type": "application/json",

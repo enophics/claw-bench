@@ -8,7 +8,7 @@ import type { generateObject } from "ai";
 type GenerateObjectOptions = Parameters<typeof generateObject>[0];
 type SupportedModel = NonNullable<GenerateObjectOptions["model"]>;
 
-const DEFAULT_BASE_URL = "https://claw.ai/zen/v1";
+const DEFAULT_BASE_URL = "https://claw.sc/zen/v1";
 const CLAW_PREFIX = "claw/";
 const API_KEY_ENV_VARS = ["CLAW_API_KEY"];
 
@@ -34,7 +34,7 @@ function resolveZenApiKey(): string {
     [
       "Missing Claw Zen API key.",
       "Set CLAW_API_KEY before running the CLI.",
-      "See https://claw.ai/docs/zen/ for instructions.",
+      "See https://claw.sc/docs/zen/ for instructions.",
     ].join(" "),
   );
 }
